@@ -1,0 +1,23 @@
+# Ignore tests
+test/
+tests/
+__tests__/
+**/*.test.js
+**/*.spec.js
+
+# Ignore specific local build artifacts
+my-titan-app/
+
+# Source Map files
+*.map
+
+# Editor directories and files
+.idea
+.vscode
+*.swp
+*.swo
+
+# Generic ignores
+.git/
+.gitignore
+.npmignore

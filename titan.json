@@ -1,0 +1,6 @@
+{
+  "name": "orbit-http",
+  "version": "1.0.0",
+  "main": "index.js",
+  "description": "Lightweight, Axios-style HTTP client for the TitanPL Gravity Runtime. Synchronous, zero-dependency, fetch-native."
+}
